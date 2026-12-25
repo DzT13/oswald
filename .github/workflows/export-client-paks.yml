@@ -15,26 +15,85 @@ jobs:
   export-client-paks:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out client repository with Git LFS
+      - name: Check out client repository without automatic LFS download
         uses: actions/checkout@v4
         with:
-          lfs: true
-      - name: Verify and package PAK files
+          lfs: false
+      - name: Fetch only relevant update packages
         shell: bash
         run: |
           set -euo pipefail
-          git lfs pull
-          mkdir -p client-export
-          find . -maxdepth 1 -type f \( -iname '*.pak' -o -iname '*.pak.bak' \) -exec cp -- {} client-export/ \;
-          test "$(find client-export -type f | wc -l)" -gt 0
-          echo "Retrieved PAK files:"
-          ls -lh client-export
-          zip -qr oswald-client-paks.zip client-export
-          unzip -t oswald-client-paks.zip
-      - name: Upload PAK archive
+          FILES=(
+            update26.pak
+            update26.pak.bak
+            update27.pak
+            update28.pak
+            update29.pak
+            update30.pak
+            update31.pak
+            update32.pak
+          )
+          INCLUDE="update26.pak,update26.pak.bak,update27.pak,update28.pak,update29.pak,update30.pak,update31.pak,update32.pak"
+          git lfs install --local
+          git lfs fetch origin main --include="$INCLUDE"
+          git lfs checkout "${FILES[@]}"
+          for file in "${FILES[@]}"; do
+            test -s "$file"
+            echo "$file: $(stat -c '%s bytes' "$file")"
+          done
+      - name: Upload update26 package
         uses: actions/upload-artifact@v4
         with:
-          name: oswald-client-paks
-          path: oswald-client-paks.zip
+          name: oswald-update26-pak
+          path: update26.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update26 backup
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update26-pak-backup
+          path: update26.pak.bak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update27 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update27-pak
+          path: update27.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update28 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update28-pak
+          path: update28.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update29 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update29-pak
+          path: update29.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update30 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update30-pak
+          path: update30.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update31 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update31-pak
+          path: update31.pak
+          if-no-files-found: error
+          retention-days: 3
+      - name: Upload update32 package
+        uses: actions/upload-artifact@v4
+        with:
+          name: oswald-update32-pak
+          path: update32.pak
           if-no-files-found: error
           retention-days: 3
