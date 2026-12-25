@@ -1,0 +1,6 @@
+﻿[00:00:01.016] [CONNECT] update started gameName="" host=127.0.0.1 port=2121 passive=1
+[00:00:01.109] [CONNECT] UpdateThread entered gameName="Angels Online" path="C:\AO\Angels Online"
+[00:00:01.141] [VERSION] negotiated cur=8.5.1.0 new=0 loader=1.7
+[00:00:01.141] [RESULT] no update needed cur=8.5.1.0 latest=0
+[00:00:01.609] [RESULT] OnFinish entered total_bytes=0
+[00:00:01.609] [RESULT] angel.dat: Exists

@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+	<window name="FARM_PLAYERSTAT_WND" x="1100" y="384"/>
+	<window name="GUILD_USE_EXPBELL" x="0" y="0"/>
+	<window name="WND_ACHIMNT" x="325" y="163"/>
+	<window name="WND_ACTBOARD" x="95" y="61"/>
+	<window name="WND_AUTOROBOT" x="618" y="104"/>
+	<window name="WND_BANK" x="479" y="326"/>
+	<window name="WND_BANKBAGS1" x="0" y="260"/>
+	<window name="WND_BANKBAGS2" x="0" y="427"/>
+	<window name="WND_BANKBAGS3" x="202" y="0"/>
+	<window name="WND_BANKBAGS4" x="202" y="167"/>
+	<window name="WND_BANKBAGS5" x="202" y="334"/>
+	<window name="WND_BANKBAGS6" x="202" y="501"/>
+	<window name="WND_BATTLE_PASS" x="95" y="61"/>
+	<window name="WND_CAPTCHA" x="584" y="380">
+		<custom name="CAPTCHA_STYLE" value="0"/>
+	</window>
+	<window name="WND_CARDBOOK" x="40" y="90"/>
+	<window name="WND_CHAR_INFO" x="0" y="0">
+		<custom name="SWITCH_CHARINFO" value="0"/>
+		<custom name="SWITCH_SKILLEXP" value="1"/>
+		<custom name="SYSTEM_CHANNEL_SIZE" value="2"/>
+		<custom name="SYSTEM_CUR_CHANNEL" value="3"/>
+		<custom name="WND_COMMAND_HIDE" value="0"/>
+	</window>
+	<window name="WND_CLTN" x="310" y="93"/>
+	<window name="WND_DAILYEVENT" x="323" y="273"/>
+	<window name="WND_DOLLCARD_BAG" x="597" y="314"/>
+	<window name="WND_EMOTION" x="643" y="120"/>
+	<window name="WND_EQUIP" x="297" y="83"/>
+	<window name="WND_EXCHANGE" x="0" y="0"/>
+	<window name="WND_EXCHECK" x="0" y="0"/>
+	<window name="WND_FARM" x="100" y="100"/>
+	<window name="WND_FRIEND" x="206" y="99"/>
+	<window name="WND_FURNITUREINFO" x="1100" y="0"/>
+	<window name="WND_FURNITURELIST" x="1183" y="200"/>
+	<window name="WND_GATHERING" x="570" y="60"/>
+	<window name="WND_GOTO_QTMAP" x="244" y="126"/>
+	<window name="WND_GROUP" x="306" y="232"/>
+	<window name="WND_GUILD" x="238" y="228">
+		<custom name="GUILD_CAN_CONTRIB_ONLY" value="0"/>
+	</window>
+	<window name="WND_GVG" x="461" y="207"/>
+	<window name="WND_GVG_BATTLEFIELD" x="1098" y="384"/>
+	<window name="WND_GVG_BF_SCORE" x="548" y="80"/>
+	<window name="WND_HOUSEINFO" x="474" y="74"/>
+	<window name="WND_HOUSEMOBGEN_SLOT" x="530" y="304"/>
+	<window name="WND_HOUSEPET_SLOT" x="530" y="304"/>
+	<window name="WND_ITEM" x="820" y="444"/>
+	<window name="WND_JUMPMAP_MAIN" x="248" y="180"/>
+	<window name="WND_MAKE" x="6" y="2"/>
+	<window name="WND_MAKING" x="570" y="60"/>
+	<window name="WND_MALL" x="393" y="146"/>
+	<window name="WND_MESSAGE" x="960" y="618"/>
+	<window name="WND_MINIMAP" x="1115" y="0"/>
+	<window name="WND_NPCINFO" x="314" y="72"/>
+	<window name="WND_NPCSALE" x="334" y="77">
+		<custom name="NPCSALE_LEARN_SCROLL_ONLY" value="0"/>
+	</window>
+	<window name="WND_PACKAGE" x="1039" y="168"/>
+	<window name="WND_PARTNER" x="1215" y="125"/>
+	<window name="WND_PARTNER_CMD" x="1242" y="156"/>
+	<window name="WND_PET_EQUIP_WINDOW" x="222" y="277"/>
+	<window name="WND_PET_INFO" x="2" y="277">
+		<custom name="SWITCH_PET_INFO" value="1"/>
+	</window>
+	<window name="WND_PET_RESURRECT" x="155" y="131"/>
+	<window name="WND_QUEST" x="573" y="397"/>
+	<window name="WND_QUESTION_JOIN" x="640" y="184"/>
+	<window name="WND_QUEST_SHORTCUT" x="1080" y="184"/>
+	<window name="WND_QUICK_COMMAND" x="215" y="0">
+		<custom name="QUICK_COMMAND_TYPE" value="1"/>
+		<custom name="QUICK_COMMAND_X1" value="13"/>
+		<custom name="QUICK_COMMAND_X2" value="215"/>
+		<custom name="QUICK_COMMAND_Y1" value="94"/>
+		<custom name="QUICK_COMMAND_Y2" value="0"/>
+	</window>
+	<window name="WND_REPAIR" x="150" y="134"/>
+	<window name="WND_ROULETTE" x="400" y="132"/>
+	<window name="WND_ROULETTE_LOG" x="0" y="254"/>
+	<window name="WND_SALE" x="460" y="178"/>
+	<window name="WND_SALE_TRADE" x="639" y="184"/>
+	<window name="WND_SKILLS" x="1023" y="275"/>
+	<window name="WND_SKILLS_CHANGE" x="543" y="145"/>
+	<window name="WND_STAGEMAP" x="0" y="0"/>
+	<window name="WND_STARCARD_MAIN" x="0" y="0"/>
+	<window name="WND_SYSTEM" x="820" y="154"/>
+	<window name="WND_TRADE" x="100" y="100"/>
+	<window name="WND_TUTIONWINDOW" x="356" y="495"/>
+	<window name="Wnd_MINIGAME" x="980" y="100"/>
+</root>

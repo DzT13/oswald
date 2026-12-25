@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<root>
+	<window name="FARM_PLAYERSTAT_WND" x="1100" y="360"/>
+	<window name="WND_ACTBOARD" x="282" y="114"/>
+	<window name="WND_AUTOROBOT" x="175" y="79"/>
+	<window name="WND_BANK" x="0" y="0"/>
+	<window name="WND_BANKBAGS1" x="0" y="0"/>
+	<window name="WND_BANKBAGS2" x="0" y="0"/>
+	<window name="WND_BANKBAGS3" x="271" y="172"/>
+	<window name="WND_BANKBAGS4" x="267" y="3"/>
+	<window name="WND_BANKBAGS5" x="0" y="0"/>
+	<window name="WND_BANKBAGS6" x="0" y="0"/>
+	<window name="WND_BATTLE_PASS" x="282" y="114"/>
+	<window name="WND_CARDBOOK" x="40" y="90"/>
+	<window name="WND_CHAR_INFO" x="2" y="0">
+		<custom name="SWITCH_CHARINFO" value="0"/>
+		<custom name="SWITCH_SKILLEXP" value="1"/>
+		<custom name="SYSTEM_CHANNEL_SIZE" value="3"/>
+		<custom name="SYSTEM_CUR_CHANNEL" value="0"/>
+		<custom name="WND_COMMAND_HIDE" value="0"/>
+	</window>
+	<window name="WND_CLTN" x="264" y="160"/>
+	<window name="WND_DAILYEVENT" x="0" y="0"/>
+	<window name="WND_DOLLCARD_BAG" x="640" y="160"/>
+	<window name="WND_EMOTION" x="640" y="160"/>
+	<window name="WND_EQUIP" x="0" y="0"/>
+	<window name="WND_EXCHANGE" x="2" y="6"/>
+	<window name="WND_EXCHECK" x="2" y="6"/>
+	<window name="WND_FARM" x="100" y="100"/>
+	<window name="WND_FRIEND" x="640" y="160"/>
+	<window name="WND_GOTO_QTMAP" x="0" y="0"/>
+	<window name="WND_GROUP" x="640" y="160"/>
+	<window name="WND_GUILD" x="640" y="161">
+		<custom name="GUILD_CAN_CONTRIB_ONLY" value="0"/>
+	</window>
+	<window name="WND_HOUSEINFO" x="640" y="160"/>
+	<window name="WND_ITEM" x="780" y="173"/>
+	<window name="WND_JUMPMAP_MAIN" x="0" y="231"/>
+	<window name="WND_MALL" x="260" y="160"/>
+	<window name="WND_MESSAGE" x="830" y="570"/>
+	<window name="WND_MINIMAP" x="1106" y="3"/>
+	<window name="WND_NPCINFO" x="581" y="70"/>
+	<window name="WND_NPCSALE" x="124" y="107">
+		<custom name="NPCSALE_LEARN_SCROLL_ONLY" value="0"/>
+	</window>
+	<window name="WND_PACKAGE" x="1048" y="173"/>
+	<window name="WND_PARTNER" x="1215" y="125"/>
+	<window name="WND_PARTNER_CMD" x="1227" y="171"/>
+	<window name="WND_PET_EQUIP_WINDOW" x="320" y="100"/>
+	<window name="WND_PET_INFO" x="100" y="100">
+		<custom name="SWITCH_PET_INFO" value="1"/>
+	</window>
+	<window name="WND_QUEST" x="640" y="160"/>
+	<window name="WND_QUEST_SHORTCUT" x="1086" y="139"/>
+	<window name="WND_QUICK_COMMAND" x="252" y="0">
+		<custom name="QUICK_COMMAND_TYPE" value="1"/>
+		<custom name="QUICK_COMMAND_X1" value="13"/>
+		<custom name="QUICK_COMMAND_X2" value="252"/>
+		<custom name="QUICK_COMMAND_Y1" value="94"/>
+		<custom name="QUICK_COMMAND_Y2" value="0"/>
+	</window>
+	<window name="WND_REPAIR" x="398" y="239"/>
+	<window name="WND_ROULETTE" x="400" y="108"/>
+	<window name="WND_ROULETTE_LOG" x="0" y="230"/>
+	<window name="WND_SALE" x="550" y="422"/>
+	<window name="WND_SALE_TRADE" x="641" y="160"/>
+	<window name="WND_SKILLS" x="401" y="216"/>
+	<window name="WND_STAGEMAP" x="0" y="0"/>
+	<window name="WND_STARCARD_MAIN" x="0" y="0"/>
+	<window name="WND_SYSTEM" x="640" y="163"/>
+	<window name="WND_TRADE" x="100" y="100"/>
+	<window name="WND_TUTIONWINDOW" x="640" y="160"/>
+</root>

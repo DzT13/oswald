@@ -1,0 +1,48 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<root>
+	<保留 文字="gm"/>
+	<保留 文字="gameflier"/>
+	<保留 文字="gamemaster"/>
+	<保留 文字="master"/>
+	<過濾 文字="gm"/>
+	<過濾 文字="Gm"/>
+	<過濾 文字="GM"/>
+	<過濾 文字="gM"/>
+	<過濾 文字="bitch"/>
+	<過濾 文字="Bitch"/>
+	<過濾 文字="BITCH"/>
+	<過濾 文字="e04"/>
+	<過濾 文字="fuck"/>
+	<過濾 文字="Fuck"/>
+	<過濾 文字="FUCK"/>
+	<過濾 文字="bullshit"/>
+	<過濾 文字="Bullshit"/>
+	<過濾 文字="BullShit"/>
+	<過濾 文字="BULLSHIT"/>
+	<過濾 文字="suck"/>
+	<過濾 文字="Suck"/>
+	<過濾 文字="SUCK"/>
+	<過濾 文字="dick"/>
+	<過濾 文字="Dick"/>
+	<過濾 文字="DICK"/>
+	<過濾 文字="Autistic"/>
+	<過濾 文字="autistic"/>
+	<過濾 文字="AUTISTIC"/>
+	<過濾 文字="Autism"/>
+	<過濾 文字="autism"/>
+	<過濾 文字="AUTISM"/>
+	<過濾 文字="Retard"/>
+	<過濾 文字="retard"/>
+	<過濾 文字="RETARD"/>
+	<過濾 文字="Retarded"/>
+	<過濾 文字="retarded"/>
+	<過濾 文字="RETARDED"/>
+	<過濾 文字="Censor"/>
+	<過濾 文字="censor"/>
+	<過濾 文字="CENSOR"/>
+	<過濾 文字="nigga"/>
+	<過濾 文字="Nigga"/>
+	<過濾 文字="NIGGA"/>
+	<ALIAS reserved="保留" text="文字"/>
+	<ALIAS filter="過濾"/>
+</root>

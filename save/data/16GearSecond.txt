@@ -1,0 +1,9 @@
+[SALE]
+Message = T>1 For 2 Badges :D
+
+[SELL]
+ID1 = 1694097055
+ID2 = 2148922155
+Num = 1
+Price = 2000000000
+

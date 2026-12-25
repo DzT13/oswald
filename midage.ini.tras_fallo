@@ -1,0 +1,37 @@
+[OPTION]
+MusicVolume = 100
+SoundVolume = 100
+VoiceVolume = 100
+CharSound = 1
+MonsSound = 1
+EmotSound = 1
+GameWndSizeWidth = 800
+GameWndSizeHeight = 600
+GameWndFullScreen = 0
+ShowWndMix = 0
+ShowWeather = 0
+ShowShadow = 0
+ShowShop = 0
+DollEffect = 0
+SkillEffect = 0
+ShowNoHeadEQ = 0
+ShowEarthquake = 1
+SpeechBubbleEffect = 0
+ShowObjMsg = 1
+ShowCharExpMsg = 1
+ShowSkillExpMsg = 1
+ShowCharInfo = 0
+ShowCharImage = 0
+ShowCharWords = 0
+NoEqCrown = 0
+NoTrade = 0
+NoFriend = 0
+NoGroup = 0
+NoGuild = 0
+NoGame = 0
+SetSysTheme = 0
+[SYSTEM]
+Switchscreen = 1
+[LOGIN]
+Name = karmav3
+SET = 0
